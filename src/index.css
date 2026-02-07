@@ -1,0 +1,11 @@
+body {
+    min-height: 100vh;
+    background:linear-gradient(to right,#EAEFEF,#BFC9D1); /*1 i 3 de la pal 1*/
+    overflow-x: hidden;
+    
+  }
+
+
+  /* Estilos para el Navbar */
+
+
